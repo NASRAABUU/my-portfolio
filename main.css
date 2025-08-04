@@ -1,0 +1,50 @@
+
+  body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: pink;
+    color: black;
+  }
+
+  header {
+    background-color: lightseagreen;
+    color: orange;
+    padding: 20px 0;
+    text-align: center;
+  }
+
+  nav a {
+    margin: 0 15px;
+    color: blue;
+    text-decoration: none;
+  }
+
+  nav a:hover {
+    text-decoration: underline;
+  }
+
+  section {
+    padding: 20px;
+    margin: 20px;
+    background-color:wheat;
+    border-radius: 8px;
+  }
+
+  .project {
+    margin-bottom: 15px;
+  }
+
+  footer {
+    text-align: center;
+    padding: 15px;
+    background: #222;
+    color: blue;
+    margin-top: 40px;
+  }
+
+  ul {
+    list-style: square inside;
+  }
+
